@@ -1,4 +1,4 @@
-<p align="center">
+<!-- <p align="center">
   <img src="https://raw.githubusercontent.com/Lutif/Lutif/output/header.svg" width="100%" alt="Lutif Ali, software engineer at Fireflies.ai. A planet orbited by TypeScript, Go and GraphQL moons, next to a console typing what I am working on." />
 </p>
 
@@ -33,4 +33,4 @@ Outside work I build small tools and learning projects. Each planet links to its
 
 <p align="center">
   <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,go,nestjs,graphql,nodejs,react,nextjs,mongodb,redis,docker,kubernetes,gcp,rust&perline=13" alt="TypeScript, Go, NestJS, GraphQL, Node.js, React, Next.js, MongoDB, Redis, Docker, Kubernetes, Google Cloud, Rust" /></a>
-</p>
+</p> -->
